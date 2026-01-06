@@ -1,0 +1,2 @@
+# Pluginy
+Moje pluginy
